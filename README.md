@@ -116,5 +116,7 @@
 <br/>
 
 <div align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&border=false" alt="Dev Quote" />
+  <blockquote>
+    <em>"Nothing is true, everything is permitted."</em> — <strong>Assassin's Creed</strong>
+  </blockquote>
 </div>
