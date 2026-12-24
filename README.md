@@ -90,24 +90,9 @@
 <br/>
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ErevosShade&theme=tokyo-night&bg_color=0D1117&color=7AA2F7&line=7DCFFF&point=BB9AF7&hide_border=true" width="100%" alt="Activity Graph" />
-</div>
-
-<br/>
-
-<div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ErevosShade/ErevosShade/output/pacman-contribution-graph-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ErevosShade/ErevosShade/output/pacman-contribution-graph.svg" />
     <img alt="Pac-Man Contribution Graph" src="https://raw.githubusercontent.com/ErevosShade/ErevosShade/output/pacman-contribution-graph.svg" />
-  </picture>
-</div>
-
-<br/>
-
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ErevosShade/ErevosShade/output/github-contribution-grid-snake-dark.svg" />
-    <img alt="Contribution Snake" src="https://raw.githubusercontent.com/ErevosShade/ErevosShade/output/github-contribution-grid-snake.svg" />
   </picture>
 </div>
