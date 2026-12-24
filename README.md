@@ -115,8 +115,6 @@
 
 <br/>
 
-<div align="center">
-  <blockquote>
-    <em>"Nothing is true, everything is permitted."</em> — <strong>Assassin's Creed</strong>
-  </blockquote>
-</div>
+<p align="center">
+  <em>"Nothing is true, everything is permitted."</em> — <strong>Hassan-i Sabbah</strong>
+</p>
