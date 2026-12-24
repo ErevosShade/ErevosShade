@@ -55,6 +55,14 @@
 
 ---
 
+### Open Source & Community
+
+- [**Daytona**](https://github.com/daytonaio/daytona) ([fork](https://github.com/ErevosShade/daytona)) — Secure and elastic infrastructure for running AI-generated code (`TypeScript`).
+- [**cBioPortal**](https://github.com/cBioPortal/cbioportal) ([fork](https://github.com/ErevosShade/cbioportal)) — Open-source cancer genomics data visualization & analysis platform (`Java`).
+- **BIT Mesra Tech & Community**: Contributed to [**DSS-27**](https://github.com/ErevosShade/DSS-27) (Data Science Summit '27, SDS), [**Pantheon-2k25**](https://github.com/ErevosShade/Pantheon-2k25) (Annual Tech Fest), and [**IET-Website-2026**](https://github.com/ErevosShade/IET-Website-2026).
+
+---
+
 ### GitHub Activity
 
 <div align="center">
@@ -66,6 +74,22 @@
 
 <div align="center">
   <img src="https://streak-stats.demolab.com/?user=ErevosShade&theme=github-dark-blue&hide_border=true" alt="GitHub Streak" />
+</div>
+
+<br/>
+
+<div align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ErevosShade&theme=tokyo-night&bg_color=0D1117&color=7AA2F7&line=7DCFFF&point=BB9AF7&hide_border=true" width="100%" alt="Activity Graph" />
+</div>
+
+<br/>
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ErevosShade/ErevosShade/output/pacman-contribution-graph-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ErevosShade/ErevosShade/output/pacman-contribution-graph.svg" />
+    <img alt="Pac-Man Contribution Graph" src="https://raw.githubusercontent.com/ErevosShade/ErevosShade/output/pacman-contribution-graph.svg" />
+  </picture>
 </div>
 
 <br/>
