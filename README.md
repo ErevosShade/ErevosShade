@@ -116,5 +116,5 @@
 <br/>
 
 <p align="center">
-  <em>"Nothing is true, everything is permitted."</em> — <strong>Hassan-i Sabbah</strong>
+  <em>"Nothing is true, everything is permitted."</em> — <strong>Assassin's Creed</strong>
 </p>
