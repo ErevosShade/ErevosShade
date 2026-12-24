@@ -48,12 +48,10 @@
 
 | Project | Description | Stack |
 | :--- | :--- | :--- |
-| [**Krikbuzz-**](https://github.com/ErevosShade/Krikbuzz-) | Real-time cricket match centre with sub-second WebSocket fan-out, `since=<seq>` replay, over predictions, moderated fan chat, and PostgreSQL-grounded Gemini Q&A. | `TypeScript` `React` `Node.js` `PostgreSQL` `Redis` `ws` |
-| [**DSS-27**](https://github.com/ErevosShade/DSS-27) | Official website for Data Science Summit '27, organised by the Society for Data Science (SDS), BIT Mesra. | `TypeScript` `Web` |
-| [**25tools**](https://github.com/ErevosShade/25tools) | Collection of focused developer and productivity utilities. | `TypeScript` |
-| [**IET-Website-2026**](https://github.com/ErevosShade/IET-Website-2026) | Official web platform for IET (2026). | `JavaScript` `Web` |
-| [**attendence-app**](https://github.com/ErevosShade/attendence-app) | Mobile attendance tracking application. | `Dart` `Flutter` |
-| [**Robulation26**](https://github.com/ErevosShade/Robulation26) | Event web platform built with TypeScript. | `TypeScript` |
+| [**Krikbuzz-**](https://github.com/ErevosShade/Krikbuzz-) | Real-time cricket match centre engineered for `<1s` WebSocket fan-out, zero-loss `since=<seq>` reconnect replay, over-by-over predictions, rate-limited AI-moderated chat, and PostgreSQL-grounded Gemini Q&amp;A. | `TypeScript` `React` `Node.js` `PostgreSQL` `Redis` `ws` |
+| [**25tools**](https://github.com/ErevosShade/25tools) | All-in-one browser-first productivity &amp; document toolkit—featuring PDF manipulation, image compression, Markdown/DOCX conversion, and QR generation with zero server round-trips. | `TypeScript` `Next.js 16` `React 19` `Neon` |
+| [**TrackBridge**](https://github.com/ErevosShade/TrackBridge) | Full-stack monorepo (`client` / `server` / `packages`) bridging tracking workflows and shared domain packages in a unified JavaScript architecture. | `JavaScript` `Node.js` `Monorepo` |
+| [**nss-bitm**](https://github.com/ErevosShade/nss-bitm) | Official web platform for **NSS BIT Mesra**, built to showcase community initiatives, events, and student volunteer drives with fast Vite bundling. | `JavaScript` `React` `Vite` |
 
 ---
 
