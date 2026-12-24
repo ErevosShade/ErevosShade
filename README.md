@@ -1,104 +1,80 @@
 <div align="center">
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1000&color=FFFFFF&center=true&vCenter=true&width=600&lines=Hey+there!+%F0%9F%91%8B+I'm+Erevos;aka+Harshit,+a+dev+diving+into+B.Tech;Currently+exploring+ML+Research;and+having+fun+learning+Go!" alt="Typing SVG" />
+
+# Harshit Singh Bhandari (`Erevos`)
+
+**Full-Stack & Systems-Oriented Developer · B.Tech @ BIT Mesra · ML & Real-Time Web**
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Harshit%20Singh%20Bhandari-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/erevos/)
+[![GitHub](https://img.shields.io/badge/GitHub-ErevosShade-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/ErevosShade)
+![Profile Views](https://komarev.com/ghpvc/?username=ErevosShade&color=0969DA&style=flat-square&label=PROFILE+VIEWS)
+
 </div>
 
 ---
 
-### 👋 About Me
+### About
 
-Hi there! I'm Harshit, but you can call me Erevos – my dev alter ego 😎. I'm about to embark on my B.Tech journey, and before the real chaos begins, wish me luck! (Just kidding... mostly 😌)
-
-Here's a little more about my adventure:
-
-*   🚀 Kicking off my B.Tech life, ready to build some cool stuff!
-*   🔬 Currently deep-diving into **ML Research**, exploring the fascinating world of artificial intelligence.
-*   📚 Expanding my toolkit by learning **Go**, excited to see what I can create with it.
-*   💡 Fun fact about me: My most productive debugging sessions often happen at 3 AM. The quiet hours just hit different! ☕
+- **Building**: Real-time web apps, full-stack TypeScript systems, and AI-grounded products.
+- **Campus & Communities**: Active contributor with **SDS (Society for Data Science)** and **IET** at **BIT Mesra**.
+- **Currently Exploring**: Distributed WebSocket architectures, Go backend services, and applied ML research.
 
 ---
 
-### 🛠️ My Toolkit & Skills
+### Tech Stack
 
-I love getting my hands dirty with a variety of technologies. Here are some of my go-to languages:
+**Languages & Frameworks**
 
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
+![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white)
+![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
+
+**Data, Infra & AI**
+
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Gemini](https://img.shields.io/badge/Gemini_API-8E75B2?style=flat-square&logo=googlegemini&logoColor=white)
 
 ---
 
-### 📊 GitHub Stats
+### Featured Projects
 
-A glimpse into my coding journey and progress!
+| Project | Description | Stack |
+| :--- | :--- | :--- |
+| [**Krikbuzz-**](https://github.com/ErevosShade/Krikbuzz-) | Real-time cricket match centre with sub-second WebSocket fan-out, `since=<seq>` replay, over predictions, moderated fan chat, and PostgreSQL-grounded Gemini Q&A. | `TypeScript` `React` `Node.js` `PostgreSQL` `Redis` `ws` |
+| [**DSS-27**](https://github.com/ErevosShade/DSS-27) | Official website for Data Science Summit '27, organised by the Society for Data Science (SDS), BIT Mesra. | `TypeScript` `Web` |
+| [**25tools**](https://github.com/ErevosShade/25tools) | Collection of focused developer and productivity utilities. | `TypeScript` |
+| [**IET-Website-2026**](https://github.com/ErevosShade/IET-Website-2026) | Official web platform for IET (2026). | `JavaScript` `Web` |
+| [**attendence-app**](https://github.com/ErevosShade/attendence-app) | Mobile attendance tracking application. | `Dart` `Flutter` |
+| [**Robulation26**](https://github.com/ErevosShade/Robulation26) | Event web platform built with TypeScript. | `TypeScript` |
+
+---
+
+### GitHub Activity
 
 <div align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=ErevosShade&show_icons=true&theme=default&hide_border=true&bg_color=00000000&title_color=FFFFFF&icon_color=A0A0A0" height="165"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ErevosShade&layout=compact&theme=default&hide_border=true&bg_color=00000000" height="165"/>
+  <img src="https://github-readme-stats.vercel.app/api?username=ErevosShade&show_icons=true&theme=github_dark&hide_border=true&bg_color=0D1117" height="160" alt="GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ErevosShade&layout=compact&theme=github_dark&hide_border=true&bg_color=0D1117" height="160" alt="Top Languages" />
 </div>
 
----
-
-### 🔥 My GitHub Streak
-
-Keeping the flame alive, one commit at a time!
+<br/>
 
 <div align="center">
-<img src="https://streak-stats.demolab.com/?user=ErevosShade&theme=default&hide_border=true"/>
+  <img src="https://streak-stats.demolab.com/?user=ErevosShade&theme=github-dark-blue&hide_border=true" alt="GitHub Streak" />
 </div>
 
----
-
-### 🏆 My GitHub Trophies
-
-Because every win, big or small, deserves a trophy!
+<br/>
 
 <div align="center">
-<img src="https://github-profile-trophy.vercel.app/?username=ErevosShade&theme=flat&no-frame=true&no-bg=true&margin-w=4"/>
-</div>
-
----
-
-### 🗓️ My Contributions
-
-Check out my contribution grid over time. Slowly building up those green squares!
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ErevosShade/ErevosShade/output/github-contribution-grid-snake-dark.svg">
-  <img alt="snake" src="https://raw.githubusercontent.com/ErevosShade/ErevosShade/output/github-contribution-grid-snake.svg">
-</picture>
-
----
-
-### 📈 Activity Graph
-
-A visual representation of my recent GitHub activity!
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=ErevosShade&theme=minimal&hide_border=true&bg_color=00000000"/>
-
----
-
-### 🌟 Featured Projects
-
-Here are a few repositories where I've been experimenting and building:
-
-*   **[ErevosShade](https://github.com/ErevosShade/ErevosShade)** - This very profile README! Keeping things organized.
-*   **[sds](https://github.com/ErevosShade/sds)** - A project currently in its early stages, stay tuned for updates!
-*   **[Portfolio](https://github.com/ErevosShade/Portfolio)** - My personal space to showcase my journey and creations.
-*   **[nss-bitm](https://github.com/ErevosShade/nss-bitm)** - A project from my time with NSS.
-*   **[authkey](https://github.com/ErevosShade/authkey)** - Working on something secure and authentication-related here! 🔐
-
----
-
-### 🤝 Let's Connect!
-
-I'm always open to new connections, collaborations, and learning opportunities. Feel free to reach out!
-
-*   **LinkedIn**: 🔗 [Harshit Singh Bhandari](https://www.linkedin.com/in/erevos/)
-
----
-
-<div align="center">
-<img src="https://komarev.com/ghpvc/?username=ErevosShade&color=FFFFFF&style=for-the-badge&label=PROFILE+VIEWS"/>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ErevosShade/ErevosShade/output/github-contribution-grid-snake-dark.svg" />
+    <img alt="Contribution Snake" src="https://raw.githubusercontent.com/ErevosShade/ErevosShade/output/github-contribution-grid-snake.svg" />
+  </picture>
 </div>
